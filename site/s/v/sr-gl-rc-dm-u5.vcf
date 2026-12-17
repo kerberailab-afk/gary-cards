@@ -12,21 +12,25 @@ item3.EMAIL;TYPE=INTERNET:info@sheetrisk.com
 item3.X-ABLabel:SheetRisk
 item4.EMAIL;TYPE=INTERNET:admin@gclevel.com
 item4.X-ABLabel:GC Level
-item5.URL:https://sheetrisk.com
-item5.X-ABLabel:SheetRisk
-item6.URL:https://gclevel.com
-item6.X-ABLabel:GC Level
-item7.URL:https://recon.surgency.cloud
-item7.X-ABLabel:RECon Group
-item8.URL:https://investordealmap.com
-item8.X-ABLabel:InvestorDealMap
-item9.URL:https://unit561.com
-item9.X-ABLabel:Unit 561
-item10.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;US
+item5.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item5.X-ABLabel:InvestorDealMap
+item6.EMAIL;TYPE=INTERNET:deals@unit561.com
+item6.X-ABLabel:Unit 561
+item7.URL:https://sheetrisk.com
+item7.X-ABLabel:SheetRisk
+item8.URL:https://gclevel.com
+item8.X-ABLabel:GC Level
+item9.URL:https://recon.surgency.cloud
+item9.X-ABLabel:RECon Group
+item10.URL:https://investordealmap.com
+item10.X-ABLabel:InvestorDealMap
+item11.URL:https://unit561.com
+item11.X-ABLabel:Unit 561
+item12.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;US
  A
-item10.X-ABLabel:RECon Group
-item11.URL:https://surgency.cloud/cards/s/?c=sr.gl.rc.dm.u5
-item11.X-ABLabel:My cards
+item12.X-ABLabel:RECon Group
+item13.URL:https://surgency.cloud/cards/s/?c=sr.gl.rc.dm.u5
+item13.X-ABLabel:My cards
 NOTE:Florida cash buyer. We buy property as-is.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w

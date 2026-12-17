@@ -17,27 +17,31 @@ item5.EMAIL;TYPE=INTERNET:gary@mrgcgroup.com
 item5.X-ABLabel:MRGC Group
 item6.EMAIL;TYPE=INTERNET:admin@gclevel.com
 item6.X-ABLabel:GC Level
-item7.URL:https://spireconstructors.com
-item7.X-ABLabel:Spire Constructors
-item8.URL:https://mrgcgroup.com
-item8.X-ABLabel:MRGC Group
-item9.URL:https://gclevel.com
-item9.X-ABLabel:GC Level
-item10.URL:https://surgency.ai
-item10.X-ABLabel:Surgency
-item11.URL:https://recon.surgency.cloud
-item11.X-ABLabel:RECon Group
-item12.URL:https://investordealmap.com
-item12.X-ABLabel:InvestorDealMap
-item13.URL:https://unit561.com
-item13.X-ABLabel:Unit 561
-item14.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
-item14.X-ABLabel:Spire Constructors
-item15.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;US
+item7.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item7.X-ABLabel:InvestorDealMap
+item8.EMAIL;TYPE=INTERNET:deals@unit561.com
+item8.X-ABLabel:Unit 561
+item9.URL:https://spireconstructors.com
+item9.X-ABLabel:Spire Constructors
+item10.URL:https://mrgcgroup.com
+item10.X-ABLabel:MRGC Group
+item11.URL:https://gclevel.com
+item11.X-ABLabel:GC Level
+item12.URL:https://surgency.ai
+item12.X-ABLabel:Surgency
+item13.URL:https://recon.surgency.cloud
+item13.X-ABLabel:RECon Group
+item14.URL:https://investordealmap.com
+item14.X-ABLabel:InvestorDealMap
+item15.URL:https://unit561.com
+item15.X-ABLabel:Unit 561
+item16.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
+item16.X-ABLabel:Spire Constructors
+item17.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;US
  A
-item15.X-ABLabel:RECon Group
-item16.URL:https://surgency.cloud/cards/s/?c=sp.mr.gl.su.rc.dm.u5
-item16.X-ABLabel:My cards
+item17.X-ABLabel:RECon Group
+item18.URL:https://surgency.cloud/cards/s/?c=sp.mr.gl.su.rc.dm.u5
+item18.X-ABLabel:My cards
 NOTE:Co-owner\, Spire Constructors. Florida Certified General Contractor\, 
  license CGC1539625. Florida cash buyer. We buy property as-is.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF

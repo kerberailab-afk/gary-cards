@@ -4,12 +4,14 @@ N:Kerber;Gary;;;
 FN:Gary Kerber
 ORG:Surgency\, InvestorDealMap
 TEL;TYPE=CELL,VOICE,pref:+17184900678
-item1.URL:https://surgency.ai
-item1.X-ABLabel:Surgency
-item2.URL:https://investordealmap.com
-item2.X-ABLabel:InvestorDealMap
-item3.URL:https://surgency.cloud/cards/s/?c=su.dm
-item3.X-ABLabel:My cards
+item1.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item1.X-ABLabel:InvestorDealMap
+item2.URL:https://surgency.ai
+item2.X-ABLabel:Surgency
+item3.URL:https://investordealmap.com
+item3.X-ABLabel:InvestorDealMap
+item4.URL:https://surgency.cloud/cards/s/?c=su.dm
+item4.X-ABLabel:My cards
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w
  BDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc

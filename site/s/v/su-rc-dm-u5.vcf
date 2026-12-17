@@ -6,18 +6,22 @@ ORG:Surgency\, RECon Group\, InvestorDealMap\, Unit 561
 TEL;TYPE=CELL,VOICE,pref:+17184900678
 item1.TEL:+18555613325
 item1.X-ABLabel:Unit 561
-item2.URL:https://surgency.ai
-item2.X-ABLabel:Surgency
-item3.URL:https://recon.surgency.cloud
-item3.X-ABLabel:RECon Group
-item4.URL:https://investordealmap.com
-item4.X-ABLabel:InvestorDealMap
-item5.URL:https://unit561.com
-item5.X-ABLabel:Unit 561
-item6.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;USA
-item6.X-ABLabel:RECon Group
-item7.URL:https://surgency.cloud/cards/s/?c=su.rc.dm.u5
-item7.X-ABLabel:My cards
+item2.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item2.X-ABLabel:InvestorDealMap
+item3.EMAIL;TYPE=INTERNET:deals@unit561.com
+item3.X-ABLabel:Unit 561
+item4.URL:https://surgency.ai
+item4.X-ABLabel:Surgency
+item5.URL:https://recon.surgency.cloud
+item5.X-ABLabel:RECon Group
+item6.URL:https://investordealmap.com
+item6.X-ABLabel:InvestorDealMap
+item7.URL:https://unit561.com
+item7.X-ABLabel:Unit 561
+item8.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;USA
+item8.X-ABLabel:RECon Group
+item9.URL:https://surgency.cloud/cards/s/?c=su.rc.dm.u5
+item9.X-ABLabel:My cards
 NOTE:Florida cash buyer. We buy property as-is.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w

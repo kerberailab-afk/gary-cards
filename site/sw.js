@@ -1,4 +1,4 @@
-const CACHE = 'cards-1f28959e';
+const CACHE = 'cards-9980b1e9';
 const SHELL = ["./", "index.html", "app.webmanifest", "icon-180.png", "icon-192.png", "spire/thumb.jpg", "mrgc/thumb.jpg", "sheetrisk/thumb.jpg", "gclevel/thumb.jpg", "surgency/thumb.jpg", "recon/thumb.jpg", "dealmap/thumb.jpg", "unit561/thumb.jpg"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); });

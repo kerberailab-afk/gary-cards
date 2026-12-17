@@ -291,7 +291,7 @@ CARDS = [
     dict(
         slug="dealmap", company="InvestorDealMap", title="",
         pitch="Zoning, proposed rezonings, flood zones and the deals that pass your rules, all on one map.",
-        phones=[], email="",
+        phones=[], email="admin@investordealmap.com",
         website=("investordealmap.com", "https://investordealmap.com"),
         links=[], address=None, fine="", note="",
         fonts="",
@@ -311,7 +311,7 @@ CARDS = [
         slug="unit561", company="Unit 561", title="",
         pitch="We buy Florida property for cash. Top dollar for the houses nobody else wants, bought as-is with no fees or commissions.",
         phones=[("Phone", "(855) 561-DEAL", "+18555613325")],
-        email="",
+        email="deals@unit561.com",
         website=("unit561.com", "https://unit561.com"),
         links=[],  # add ("No obligation", "Get my cash offer", "https://unit561.com/#offer") once the site's form is connected
         address=None,

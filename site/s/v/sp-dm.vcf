@@ -8,14 +8,16 @@ item1.TEL:+18447747342
 item1.X-ABLabel:Spire Constructors
 item2.EMAIL;TYPE=INTERNET:gkerber@spireconstructors.com
 item2.X-ABLabel:Spire Constructors
-item3.URL:https://spireconstructors.com
-item3.X-ABLabel:Spire Constructors
-item4.URL:https://investordealmap.com
-item4.X-ABLabel:InvestorDealMap
-item5.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
-item5.X-ABLabel:Spire Constructors
-item6.URL:https://surgency.cloud/cards/s/?c=sp.dm
-item6.X-ABLabel:My cards
+item3.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item3.X-ABLabel:InvestorDealMap
+item4.URL:https://spireconstructors.com
+item4.X-ABLabel:Spire Constructors
+item5.URL:https://investordealmap.com
+item5.X-ABLabel:InvestorDealMap
+item6.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
+item6.X-ABLabel:Spire Constructors
+item7.URL:https://surgency.cloud/cards/s/?c=sp.dm
+item7.X-ABLabel:My cards
 NOTE:Co-owner\, Spire Constructors. Florida Certified General Contractor\, 
  license CGC1539625.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF

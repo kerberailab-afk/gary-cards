@@ -21,29 +21,33 @@ item7.EMAIL;TYPE=INTERNET:info@sheetrisk.com
 item7.X-ABLabel:SheetRisk
 item8.EMAIL;TYPE=INTERNET:admin@gclevel.com
 item8.X-ABLabel:GC Level
-item9.URL:https://spireconstructors.com
-item9.X-ABLabel:Spire Constructors
-item10.URL:https://mrgcgroup.com
-item10.X-ABLabel:MRGC Group
-item11.URL:https://sheetrisk.com
-item11.X-ABLabel:SheetRisk
-item12.URL:https://gclevel.com
-item12.X-ABLabel:GC Level
-item13.URL:https://surgency.ai
-item13.X-ABLabel:Surgency
-item14.URL:https://recon.surgency.cloud
-item14.X-ABLabel:RECon Group
-item15.URL:https://investordealmap.com
-item15.X-ABLabel:InvestorDealMap
-item16.URL:https://unit561.com
-item16.X-ABLabel:Unit 561
-item17.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
-item17.X-ABLabel:Spire Constructors
-item18.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;US
+item9.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item9.X-ABLabel:InvestorDealMap
+item10.EMAIL;TYPE=INTERNET:deals@unit561.com
+item10.X-ABLabel:Unit 561
+item11.URL:https://spireconstructors.com
+item11.X-ABLabel:Spire Constructors
+item12.URL:https://mrgcgroup.com
+item12.X-ABLabel:MRGC Group
+item13.URL:https://sheetrisk.com
+item13.X-ABLabel:SheetRisk
+item14.URL:https://gclevel.com
+item14.X-ABLabel:GC Level
+item15.URL:https://surgency.ai
+item15.X-ABLabel:Surgency
+item16.URL:https://recon.surgency.cloud
+item16.X-ABLabel:RECon Group
+item17.URL:https://investordealmap.com
+item17.X-ABLabel:InvestorDealMap
+item18.URL:https://unit561.com
+item18.X-ABLabel:Unit 561
+item19.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
+item19.X-ABLabel:Spire Constructors
+item20.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;US
  A
-item18.X-ABLabel:RECon Group
-item19.URL:https://surgency.cloud/cards/s/?c=sp.mr.sr.gl.su.rc.dm.u5
-item19.X-ABLabel:My cards
+item20.X-ABLabel:RECon Group
+item21.URL:https://surgency.cloud/cards/s/?c=sp.mr.sr.gl.su.rc.dm.u5
+item21.X-ABLabel:My cards
 NOTE:Co-owner\, Spire Constructors. Florida Certified General Contractor\, 
  license CGC1539625. Florida cash buyer. We buy property as-is.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF

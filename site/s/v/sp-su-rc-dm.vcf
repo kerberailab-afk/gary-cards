@@ -8,20 +8,22 @@ item1.TEL:+18447747342
 item1.X-ABLabel:Spire Constructors
 item2.EMAIL;TYPE=INTERNET:gkerber@spireconstructors.com
 item2.X-ABLabel:Spire Constructors
-item3.URL:https://spireconstructors.com
-item3.X-ABLabel:Spire Constructors
-item4.URL:https://surgency.ai
-item4.X-ABLabel:Surgency
-item5.URL:https://recon.surgency.cloud
-item5.X-ABLabel:RECon Group
-item6.URL:https://investordealmap.com
-item6.X-ABLabel:InvestorDealMap
-item7.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
-item7.X-ABLabel:Spire Constructors
-item8.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;USA
-item8.X-ABLabel:RECon Group
-item9.URL:https://surgency.cloud/cards/s/?c=sp.su.rc.dm
-item9.X-ABLabel:My cards
+item3.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item3.X-ABLabel:InvestorDealMap
+item4.URL:https://spireconstructors.com
+item4.X-ABLabel:Spire Constructors
+item5.URL:https://surgency.ai
+item5.X-ABLabel:Surgency
+item6.URL:https://recon.surgency.cloud
+item6.X-ABLabel:RECon Group
+item7.URL:https://investordealmap.com
+item7.X-ABLabel:InvestorDealMap
+item8.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
+item8.X-ABLabel:Spire Constructors
+item9.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;USA
+item9.X-ABLabel:RECon Group
+item10.URL:https://surgency.cloud/cards/s/?c=sp.su.rc.dm
+item10.X-ABLabel:My cards
 NOTE:Co-owner\, Spire Constructors. Florida Certified General Contractor\, 
  license CGC1539625.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF

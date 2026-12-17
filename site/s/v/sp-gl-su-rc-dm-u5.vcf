@@ -13,25 +13,29 @@ item3.EMAIL;TYPE=INTERNET:gkerber@spireconstructors.com
 item3.X-ABLabel:Spire Constructors
 item4.EMAIL;TYPE=INTERNET:admin@gclevel.com
 item4.X-ABLabel:GC Level
-item5.URL:https://spireconstructors.com
-item5.X-ABLabel:Spire Constructors
-item6.URL:https://gclevel.com
-item6.X-ABLabel:GC Level
-item7.URL:https://surgency.ai
-item7.X-ABLabel:Surgency
-item8.URL:https://recon.surgency.cloud
-item8.X-ABLabel:RECon Group
-item9.URL:https://investordealmap.com
-item9.X-ABLabel:InvestorDealMap
-item10.URL:https://unit561.com
-item10.X-ABLabel:Unit 561
-item11.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
-item11.X-ABLabel:Spire Constructors
-item12.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;US
+item5.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item5.X-ABLabel:InvestorDealMap
+item6.EMAIL;TYPE=INTERNET:deals@unit561.com
+item6.X-ABLabel:Unit 561
+item7.URL:https://spireconstructors.com
+item7.X-ABLabel:Spire Constructors
+item8.URL:https://gclevel.com
+item8.X-ABLabel:GC Level
+item9.URL:https://surgency.ai
+item9.X-ABLabel:Surgency
+item10.URL:https://recon.surgency.cloud
+item10.X-ABLabel:RECon Group
+item11.URL:https://investordealmap.com
+item11.X-ABLabel:InvestorDealMap
+item12.URL:https://unit561.com
+item12.X-ABLabel:Unit 561
+item13.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
+item13.X-ABLabel:Spire Constructors
+item14.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;US
  A
-item12.X-ABLabel:RECon Group
-item13.URL:https://surgency.cloud/cards/s/?c=sp.gl.su.rc.dm.u5
-item13.X-ABLabel:My cards
+item14.X-ABLabel:RECon Group
+item15.URL:https://surgency.cloud/cards/s/?c=sp.gl.su.rc.dm.u5
+item15.X-ABLabel:My cards
 NOTE:Co-owner\, Spire Constructors. Florida Certified General Contractor\, 
  license CGC1539625. Florida cash buyer. We buy property as-is.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF

@@ -14,20 +14,22 @@ item4.EMAIL;TYPE=INTERNET:gary@mrgcgroup.com
 item4.X-ABLabel:MRGC Group
 item5.EMAIL;TYPE=INTERNET:admin@gclevel.com
 item5.X-ABLabel:GC Level
-item6.URL:https://spireconstructors.com
-item6.X-ABLabel:Spire Constructors
-item7.URL:https://mrgcgroup.com
-item7.X-ABLabel:MRGC Group
-item8.URL:https://gclevel.com
-item8.X-ABLabel:GC Level
-item9.URL:https://surgency.ai
-item9.X-ABLabel:Surgency
-item10.URL:https://investordealmap.com
-item10.X-ABLabel:InvestorDealMap
-item11.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
-item11.X-ABLabel:Spire Constructors
-item12.URL:https://surgency.cloud/cards/s/?c=sp.mr.gl.su.dm
-item12.X-ABLabel:My cards
+item6.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item6.X-ABLabel:InvestorDealMap
+item7.URL:https://spireconstructors.com
+item7.X-ABLabel:Spire Constructors
+item8.URL:https://mrgcgroup.com
+item8.X-ABLabel:MRGC Group
+item9.URL:https://gclevel.com
+item9.X-ABLabel:GC Level
+item10.URL:https://surgency.ai
+item10.X-ABLabel:Surgency
+item11.URL:https://investordealmap.com
+item11.X-ABLabel:InvestorDealMap
+item12.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
+item12.X-ABLabel:Spire Constructors
+item13.URL:https://surgency.cloud/cards/s/?c=sp.mr.gl.su.dm
+item13.X-ABLabel:My cards
 NOTE:Co-owner\, Spire Constructors. Florida Certified General Contractor\, 
  license CGC1539625.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF

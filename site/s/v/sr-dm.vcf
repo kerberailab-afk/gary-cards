@@ -8,12 +8,14 @@ item1.TEL:+18555574338
 item1.X-ABLabel:SheetRisk
 item2.EMAIL;TYPE=INTERNET:info@sheetrisk.com
 item2.X-ABLabel:SheetRisk
-item3.URL:https://sheetrisk.com
-item3.X-ABLabel:SheetRisk
-item4.URL:https://investordealmap.com
-item4.X-ABLabel:InvestorDealMap
-item5.URL:https://surgency.cloud/cards/s/?c=sr.dm
-item5.X-ABLabel:My cards
+item3.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item3.X-ABLabel:InvestorDealMap
+item4.URL:https://sheetrisk.com
+item4.X-ABLabel:SheetRisk
+item5.URL:https://investordealmap.com
+item5.X-ABLabel:InvestorDealMap
+item6.URL:https://surgency.cloud/cards/s/?c=sr.dm
+item6.X-ABLabel:My cards
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w
  BDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc

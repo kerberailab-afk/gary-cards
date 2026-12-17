@@ -4,14 +4,16 @@ N:Kerber;Gary;;;
 FN:Gary Kerber
 ORG:RECon Group\, InvestorDealMap
 TEL;TYPE=CELL,VOICE,pref:+17184900678
-item1.URL:https://recon.surgency.cloud
-item1.X-ABLabel:RECon Group
-item2.URL:https://investordealmap.com
-item2.X-ABLabel:InvestorDealMap
-item3.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;USA
-item3.X-ABLabel:RECon Group
-item4.URL:https://surgency.cloud/cards/s/?c=rc.dm
-item4.X-ABLabel:My cards
+item1.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item1.X-ABLabel:InvestorDealMap
+item2.URL:https://recon.surgency.cloud
+item2.X-ABLabel:RECon Group
+item3.URL:https://investordealmap.com
+item3.X-ABLabel:InvestorDealMap
+item4.ADR:;;Mandel Public Library\, 411 Clematis St;West Palm Beach;FL;;USA
+item4.X-ABLabel:RECon Group
+item5.URL:https://surgency.cloud/cards/s/?c=rc.dm
+item5.X-ABLabel:My cards
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w
  BDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc

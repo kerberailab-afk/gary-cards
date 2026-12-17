@@ -10,16 +10,18 @@ item2.EMAIL;TYPE=INTERNET:gkerber@spireconstructors.com
 item2.X-ABLabel:Spire Constructors
 item3.EMAIL;TYPE=INTERNET:admin@gclevel.com
 item3.X-ABLabel:GC Level
-item4.URL:https://spireconstructors.com
-item4.X-ABLabel:Spire Constructors
-item5.URL:https://gclevel.com
-item5.X-ABLabel:GC Level
-item6.URL:https://investordealmap.com
-item6.X-ABLabel:InvestorDealMap
-item7.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
-item7.X-ABLabel:Spire Constructors
-item8.URL:https://surgency.cloud/cards/s/?c=sp.gl.dm
-item8.X-ABLabel:My cards
+item4.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item4.X-ABLabel:InvestorDealMap
+item5.URL:https://spireconstructors.com
+item5.X-ABLabel:Spire Constructors
+item6.URL:https://gclevel.com
+item6.X-ABLabel:GC Level
+item7.URL:https://investordealmap.com
+item7.X-ABLabel:InvestorDealMap
+item8.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
+item8.X-ABLabel:Spire Constructors
+item9.URL:https://surgency.cloud/cards/s/?c=sp.gl.dm
+item9.X-ABLabel:My cards
 NOTE:Co-owner\, Spire Constructors. Florida Certified General Contractor\, 
  license CGC1539625.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF

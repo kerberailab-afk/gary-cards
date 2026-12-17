@@ -10,14 +10,18 @@ item2.TEL:+18555613325
 item2.X-ABLabel:Unit 561
 item3.EMAIL;TYPE=INTERNET:gary@mrgcgroup.com
 item3.X-ABLabel:MRGC Group
-item4.URL:https://mrgcgroup.com
-item4.X-ABLabel:MRGC Group
-item5.URL:https://investordealmap.com
-item5.X-ABLabel:InvestorDealMap
-item6.URL:https://unit561.com
-item6.X-ABLabel:Unit 561
-item7.URL:https://surgency.cloud/cards/s/?c=mr.dm.u5
-item7.X-ABLabel:My cards
+item4.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item4.X-ABLabel:InvestorDealMap
+item5.EMAIL;TYPE=INTERNET:deals@unit561.com
+item5.X-ABLabel:Unit 561
+item6.URL:https://mrgcgroup.com
+item6.X-ABLabel:MRGC Group
+item7.URL:https://investordealmap.com
+item7.X-ABLabel:InvestorDealMap
+item8.URL:https://unit561.com
+item8.X-ABLabel:Unit 561
+item9.URL:https://surgency.cloud/cards/s/?c=mr.dm.u5
+item9.X-ABLabel:My cards
 NOTE:Florida cash buyer. We buy property as-is.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w

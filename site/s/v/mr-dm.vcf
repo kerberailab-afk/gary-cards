@@ -8,12 +8,14 @@ item1.TEL:+18446742872
 item1.X-ABLabel:MRGC Group
 item2.EMAIL;TYPE=INTERNET:gary@mrgcgroup.com
 item2.X-ABLabel:MRGC Group
-item3.URL:https://mrgcgroup.com
-item3.X-ABLabel:MRGC Group
-item4.URL:https://investordealmap.com
-item4.X-ABLabel:InvestorDealMap
-item5.URL:https://surgency.cloud/cards/s/?c=mr.dm
-item5.X-ABLabel:My cards
+item3.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item3.X-ABLabel:InvestorDealMap
+item4.URL:https://mrgcgroup.com
+item4.X-ABLabel:MRGC Group
+item5.URL:https://investordealmap.com
+item5.X-ABLabel:InvestorDealMap
+item6.URL:https://surgency.cloud/cards/s/?c=mr.dm
+item6.X-ABLabel:My cards
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w
  BDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc

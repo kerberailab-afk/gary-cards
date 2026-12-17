@@ -19,22 +19,26 @@ item6.EMAIL;TYPE=INTERNET:gary@mrgcgroup.com
 item6.X-ABLabel:MRGC Group
 item7.EMAIL;TYPE=INTERNET:info@sheetrisk.com
 item7.X-ABLabel:SheetRisk
-item8.URL:https://spireconstructors.com
-item8.X-ABLabel:Spire Constructors
-item9.URL:https://mrgcgroup.com
-item9.X-ABLabel:MRGC Group
-item10.URL:https://sheetrisk.com
-item10.X-ABLabel:SheetRisk
-item11.URL:https://surgency.ai
-item11.X-ABLabel:Surgency
-item12.URL:https://investordealmap.com
-item12.X-ABLabel:InvestorDealMap
-item13.URL:https://unit561.com
-item13.X-ABLabel:Unit 561
-item14.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
-item14.X-ABLabel:Spire Constructors
-item15.URL:https://surgency.cloud/cards/s/?c=sp.mr.sr.su.dm.u5
-item15.X-ABLabel:My cards
+item8.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item8.X-ABLabel:InvestorDealMap
+item9.EMAIL;TYPE=INTERNET:deals@unit561.com
+item9.X-ABLabel:Unit 561
+item10.URL:https://spireconstructors.com
+item10.X-ABLabel:Spire Constructors
+item11.URL:https://mrgcgroup.com
+item11.X-ABLabel:MRGC Group
+item12.URL:https://sheetrisk.com
+item12.X-ABLabel:SheetRisk
+item13.URL:https://surgency.ai
+item13.X-ABLabel:Surgency
+item14.URL:https://investordealmap.com
+item14.X-ABLabel:InvestorDealMap
+item15.URL:https://unit561.com
+item15.X-ABLabel:Unit 561
+item16.ADR:;;1555 Palm Beach Lakes Blvd;West Palm Beach;FL;33401;USA
+item16.X-ABLabel:Spire Constructors
+item17.URL:https://surgency.cloud/cards/s/?c=sp.mr.sr.su.dm.u5
+item17.X-ABLabel:My cards
 NOTE:Co-owner\, Spire Constructors. Florida Certified General Contractor\, 
  license CGC1539625. Florida cash buyer. We buy property as-is.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF

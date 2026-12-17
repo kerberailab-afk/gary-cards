@@ -6,14 +6,16 @@ ORG:GC Level\, Surgency\, InvestorDealMap
 TEL;TYPE=CELL,VOICE,pref:+17184900678
 item1.EMAIL;TYPE=INTERNET:admin@gclevel.com
 item1.X-ABLabel:GC Level
-item2.URL:https://gclevel.com
-item2.X-ABLabel:GC Level
-item3.URL:https://surgency.ai
-item3.X-ABLabel:Surgency
-item4.URL:https://investordealmap.com
-item4.X-ABLabel:InvestorDealMap
-item5.URL:https://surgency.cloud/cards/s/?c=gl.su.dm
-item5.X-ABLabel:My cards
+item2.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item2.X-ABLabel:InvestorDealMap
+item3.URL:https://gclevel.com
+item3.X-ABLabel:GC Level
+item4.URL:https://surgency.ai
+item4.X-ABLabel:Surgency
+item5.URL:https://investordealmap.com
+item5.X-ABLabel:InvestorDealMap
+item6.URL:https://surgency.cloud/cards/s/?c=gl.su.dm
+item6.X-ABLabel:My cards
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w
  BDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc

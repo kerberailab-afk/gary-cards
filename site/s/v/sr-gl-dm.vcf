@@ -10,14 +10,16 @@ item2.EMAIL;TYPE=INTERNET:info@sheetrisk.com
 item2.X-ABLabel:SheetRisk
 item3.EMAIL;TYPE=INTERNET:admin@gclevel.com
 item3.X-ABLabel:GC Level
-item4.URL:https://sheetrisk.com
-item4.X-ABLabel:SheetRisk
-item5.URL:https://gclevel.com
-item5.X-ABLabel:GC Level
-item6.URL:https://investordealmap.com
-item6.X-ABLabel:InvestorDealMap
-item7.URL:https://surgency.cloud/cards/s/?c=sr.gl.dm
-item7.X-ABLabel:My cards
+item4.EMAIL;TYPE=INTERNET:admin@investordealmap.com
+item4.X-ABLabel:InvestorDealMap
+item5.URL:https://sheetrisk.com
+item5.X-ABLabel:SheetRisk
+item6.URL:https://gclevel.com
+item6.X-ABLabel:GC Level
+item7.URL:https://investordealmap.com
+item7.X-ABLabel:InvestorDealMap
+item8.URL:https://surgency.cloud/cards/s/?c=sr.gl.dm
+item8.X-ABLabel:My cards
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w
  BDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc
