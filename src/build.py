@@ -153,7 +153,7 @@ CARDS = [
         slug="spire", company="Spire Constructors", title="Co-owner",
         pitch="Commercial buildings, tenant fit-outs, custom homes and ADUs across Florida.",
         phones=[("Office", "(844) SPIRE-GC", "+18447747342")],
-        email="info@spireconstructors.com",
+        email="gkerber@spireconstructors.com",
         website=("spireconstructors.com", "https://spireconstructors.com"),
         links=[("Portfolio", "See our work", "https://spireconstructors.com/portfolio"),
                ("Free, no obligation", "Book a consultation", "https://spireconstructors.com/portfolio#contact")],

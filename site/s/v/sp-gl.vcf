@@ -6,7 +6,7 @@ ORG:Spire Constructors\, GC Level
 TEL;TYPE=CELL,VOICE,pref:+17184900678
 item1.TEL:+18447747342
 item1.X-ABLabel:Spire Constructors
-item2.EMAIL;TYPE=INTERNET:info@spireconstructors.com
+item2.EMAIL;TYPE=INTERNET:gkerber@spireconstructors.com
 item2.X-ABLabel:Spire Constructors
 item3.EMAIL;TYPE=INTERNET:admin@gclevel.com
 item3.X-ABLabel:GC Level
