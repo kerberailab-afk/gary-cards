@@ -6,7 +6,7 @@ ORG:SheetRisk\, Surgency
 TEL;TYPE=CELL,VOICE,pref:+17184900678
 item1.TEL:+18555574338
 item1.X-ABLabel:SheetRisk
-item2.EMAIL;TYPE=INTERNET:support@sheetrisk.com
+item2.EMAIL;TYPE=INTERNET:info@sheetrisk.com
 item2.X-ABLabel:SheetRisk
 item3.URL:https://sheetrisk.com
 item3.X-ABLabel:SheetRisk

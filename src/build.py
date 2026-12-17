@@ -203,7 +203,7 @@ CARDS = [
         slug="sheetrisk", company="SheetRisk", title="",
         pitch="Catch the conflicts before the GC does. The leading AI construction drawing reader for the people whose profits depend on it.",
         phones=[("Phone, 24/7", "(855) 55-SHEET", "+18555574338")],
-        email="support@sheetrisk.com",
+        email="info@sheetrisk.com",
         website=("sheetrisk.com", "https://sheetrisk.com"),
         links=[("No sign-up", "Try an interactive report", "https://sheetrisk.com/demo#try"),
                ("30 minutes", "Book a demo", "https://sheetrisk.com/book-a-demo")],
