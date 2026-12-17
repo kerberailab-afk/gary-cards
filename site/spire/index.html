@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gary Kerber | Spire Constructors</title>
+<meta name="description" content="Commercial buildings, tenant fit-outs, custom homes and ADUs across Florida.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B1B33">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Gary Kerber | Spire Constructors">
+<meta property="og:description" content="Commercial buildings, tenant fit-outs, custom homes and ADUs across Florida.">
+<meta property="og:url" content="https://surgency.cloud/cards/spire/">
+<meta property="og:image" content="https://surgency.cloud/cards/spire/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..800&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--page);color:var(--ink);font:400 16px/1.5 var(--body);
+ -webkit-font-smoothing:antialiased;display:flex;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;display:flex;flex-direction:column;width:100%;max-width:430px;background:var(--surface,#fff);border-radius:22px;overflow:hidden;
+ box-shadow:0 30px 70px -24px rgba(0,0,0,.45)}
+.cover{position:relative;overflow:hidden}
+.cover .motif{position:absolute;inset:0;width:100%;height:100%}
+.who{padding:24px 24px 4px}
+.name{margin:0;font-family:var(--display);font-size:34px;line-height:1.05}
+.role{margin:8px 0 0;font-weight:600;font-size:16px}
+.pitch{margin:10px 0 0;color:var(--muted);font-size:15px;line-height:1.5;max-width:34em}
+.actions{padding:20px 24px 6px;display:grid;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 14px;border-radius:var(--r);
+ font:600 15px/1 var(--body);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.save{background:var(--accent);color:var(--accent-ink);min-height:54px;font-size:16px;border:0}
+.trio{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}
+.trio .btn{background:var(--soft);color:var(--ink)}
+.btn .ic{width:20px;height:20px;flex:none}
+.ledger{list-style:none;margin:14px 0 22px;padding:0 24px}
+.ledger li+li{border-top:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:14px;padding:13px 0;color:inherit;text-decoration:none}
+.row .ic{width:20px;height:20px;flex:none;color:var(--muted)}
+.row .kv{display:flex;flex-direction:column;min-width:0}
+.row .k{font-size:12.5px;line-height:1.3;color:var(--muted)}
+.row .v{font-size:16px;font-weight:500;line-height:1.35;overflow-wrap:anywhere}
+.foot{padding:16px 24px 26px;margin-top:auto;border-top:1px solid var(--line)}
+.foot .tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.foot .tools .btn{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.fine{margin:16px 0 0;color:var(--muted);font-size:12.5px;line-height:1.45}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;background:#111827;color:#fff;
+ padding:10px 16px;border-radius:999px;font-size:14px;transition:.2s ease;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+dialog{border:0;border-radius:20px;padding:26px 24px 20px;width:min(340px,calc(100vw - 32px));text-align:center;color:#111}
+dialog::backdrop{background:rgba(10,14,22,.6)}
+dialog .qr{width:236px;height:236px;display:block;margin:0 auto}
+dialog p{margin:14px 0 16px;font-size:14px;color:#555}
+dialog button{min-height:44px;width:100%;border-radius:12px;border:1px solid #ddd;background:#fff;font:600 15px/1 system-ui,sans-serif;cursor:pointer}
+@media (max-width:480px){body{padding:0}.card{max-width:none;border-radius:0;box-shadow:none;min-height:100vh;min-height:100dvh}}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+
+.b-spire{--page:#0B1B33;--ink:#0E2A4F;--muted:#56606E;--line:#DFE5EC;--accent:#0057B8;--accent-ink:#fff;
+ --soft:#EAF1FA;--r:10px;--display:'Archivo',system-ui,sans-serif;--body:'Manrope',system-ui,sans-serif}
+.b-spire .name{font-stretch:112%;font-weight:800;letter-spacing:-.01em}
+.b-spire .cover{height:270px;background:#0B1B33}
+.b-spire .cover .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%}
+.b-spire .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,27,51,.55) 0%,rgba(11,27,51,.08) 38%,rgba(11,27,51,.88) 100%)}
+.b-spire .cover .logo{position:absolute;z-index:1;top:22px;left:24px;width:132px;height:auto}
+.b-spire .cover .tag{position:absolute;z-index:1;left:24px;right:24px;bottom:20px;margin:0;color:#fff;
+ font:800 26px/1.08 var(--display);font-stretch:118%;letter-spacing:-.01em;text-wrap:balance}
+.b-spire .cover .tag i{display:block;width:44px;height:3px;margin:0 0 12px;background:linear-gradient(90deg,#E4BC62,#B9852B);border-radius:2px}
+</style>
+</head>
+<body class="b-spire">
+<main class="card">
+<header class="cover"><img class="photo" src="cover.jpg" alt="" width="1000" height="563"><img class="logo" src="spire-logo-white.png" alt="Spire Constructors" width="757" height="328"><p class="tag"><i></i>Built to a Higher Standard.</p></header>
+<section class="who">
+<h1 class="name">Gary Kerber</h1>
+<p class="role">Co-owner, Spire Constructors</p>
+<p class="pitch">Commercial buildings, tenant fit-outs, custom homes and ADUs across Florida.</p>
+</section>
+<div class="actions">
+<a class="btn save" href="Gary-Kerber-Spire-Constructors.vcf"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8.5" r="3.6"/><path d="M3.5 19.5a6 6 0 0 1 12 0M18.5 8v6M15.5 11h6"/></svg>Save contact</a>
+<div class="trio"><a class="btn" href="tel:+17184900678"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a10.8 10.8 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a1.9 1.9 0 0 1-2 1.9A16.3 16.3 0 0 1 4.6 5.5a1.9 1.9 0 0 1 2-2z"/></svg>Call</a><a class="btn" href="sms:+17184900678"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5h15v10.5H9.2L5.6 19.2v-3.2H4.5z"/></svg>Text</a><a class="btn" href="mailto:info@spireconstructors.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="m4 6.5 8 6.2 8-6.2"/></svg>Email</a></div>
+</div>
+<ul class="ledger">
+<li><a class="row" href="tel:+17184900678"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a10.8 10.8 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a1.9 1.9 0 0 1-2 1.9A16.3 16.3 0 0 1 4.6 5.5a1.9 1.9 0 0 1 2-2z"/></svg><span class="kv"><span class="k">Cell</span><span class="v">(718) 490-0678</span></span></a></li>
+<li><a class="row" href="tel:+18447747342"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a10.8 10.8 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a1.9 1.9 0 0 1-2 1.9A16.3 16.3 0 0 1 4.6 5.5a1.9 1.9 0 0 1 2-2z"/></svg><span class="kv"><span class="k">Office</span><span class="v">(844) SPIRE-GC</span></span></a></li>
+<li><a class="row" href="mailto:info@spireconstructors.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="m4 6.5 8 6.2 8-6.2"/></svg><span class="kv"><span class="k">Email</span><span class="v">info@spireconstructors.com</span></span></a></li>
+<li><a class="row" href="https://spireconstructors.com" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5S9.6 5.9 12 3.5z"/></svg><span class="kv"><span class="k">Website</span><span class="v">spireconstructors.com</span></span></a></li>
+<li><a class="row" href="https://spireconstructors.com/portfolio" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 4.5h6v6M19.5 4.5l-8.5 8.5M17.5 13.5v5a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1h5"/></svg><span class="kv"><span class="k">Portfolio</span><span class="v">See our work</span></span></a></li>
+<li><a class="row" href="https://spireconstructors.com/portfolio#contact" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 4.5h6v6M19.5 4.5l-8.5 8.5M17.5 13.5v5a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1h5"/></svg><span class="kv"><span class="k">Free, no obligation</span><span class="v">Book a consultation</span></span></a></li>
+<li><a class="row" href="https://www.google.com/maps/search/?api=1&amp;query=1555+Palm+Beach+Lakes+Blvd%2C+West+Palm+Beach%2C+FL+33401" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="9.5" r="2.3"/></svg><span class="kv"><span class="k">Address</span><span class="v">1555 Palm Beach Lakes Blvd, West Palm Beach, FL 33401</span></span></a></li>
+</ul>
+<footer class="foot">
+<div class="tools"><button class="btn" id="share" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7.8 7.7 12 3.5l4.2 4.2M5.5 12.5v6a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share card</button><button class="btn" id="showqr" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx=".6"/><rect x="14" y="4" width="6" height="6" rx=".6"/><rect x="4" y="14" width="6" height="6" rx=".6"/><path d="M14 14h2.5v2.5H14zM17.5 17.5H20V20h-2.5zM14 18.5v1.5M20 14v1.5"/></svg>QR code</button></div>
+<p class="fine">Florida Certified General Contractor, license CGC1539625</p>
+</footer>
+</main>
+<dialog id="qrdlg" aria-label="QR code"><svg class="qr" role="img" aria-label="QR code for this card" viewBox="0 0 33 33" class="segno"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#0b1b33" d="M2 2.5h7m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m2 0h7m-29 1h1m5 0h1m1 0h2m2 0h2m4 0h1m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m6 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m4 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m3 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m3 0h1m2 0h1m3 0h1m1 0h2m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h2m5 0h4m-19 1h1m1 0h2m1 0h3m1 0h1m1 0h3m1 0h6m1 0h1m2 0h1m1 0h2m-27 1h3m5 0h2m1 0h2m3 0h7m3 0h1m-29 1h3m3 0h2m1 0h3m1 0h1m2 0h2m3 0h1m2 0h1m1 0h2m-28 1h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m6 0h1m1 0h4m4 0h1m-29 1h1m4 0h2m2 0h2m1 0h1m1 0h2m1 0h1m1 0h1m5 0h2m-27 1h1m1 0h1m1 0h2m1 0h2m3 0h1m1 0h6m2 0h1m3 0h3m-28 1h3m1 0h2m1 0h1m4 0h1m2 0h2m1 0h1m1 0h1m2 0h1m1 0h3m-28 1h1m1 0h1m1 0h1m5 0h2m1 0h1m3 0h1m1 0h3m1 0h1m2 0h1m-23 1h2m1 0h1m2 0h2m1 0h1m1 0h1m1 0h4m2 0h2m1 0h1m-27 1h2m2 0h1m1 0h1m3 0h2m1 0h2m4 0h1m2 0h1m1 0h3m-28 1h1m1 0h3m1 0h3m2 0h1m1 0h4m3 0h2m1 0h2m1 0h1m-25 1h1m2 0h1m2 0h1m2 0h1m1 0h2m2 0h1m1 0h4m3 0h1m-26 1h4m1 0h2m2 0h17m-19 1h1m1 0h2m4 0h1m3 0h1m3 0h5m-29 1h7m1 0h1m3 0h1m1 0h1m4 0h2m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h3m1 0h3m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m-28 1h1m1 0h3m1 0h1m5 0h1m2 0h4m1 0h5m1 0h2m-28 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m2 0h2m4 0h1m2 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m1 0h2m2 0h2m1 0h2m1 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m5 0h2m6 0h4m1 0h1m1 0h1m-28 1h7m1 0h1m5 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1"/></svg><p>Scan to open this card</p><button type="button">Close</button></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var t=document.querySelector('.toast');
+  function toast(m){t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},2200)}
+  var url=location.href.split('#')[0];
+  document.getElementById('share').addEventListener('click',function(){
+    var d={title:document.title,url:url};
+    if(navigator.share){navigator.share(d).catch(function(){});return}
+    if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){toast('Link copied')},function(){toast(url)})}else{toast(url)}
+  });
+  var dlg=document.getElementById('qrdlg');
+  document.getElementById('showqr').addEventListener('click',function(){if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}});
+  dlg.querySelector('button').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
+  dlg.addEventListener('click',function(e){if(e.target===dlg){dlg.close()}});
+})();
+</script>
+</body>
+</html>

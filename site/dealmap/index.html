@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gary Kerber | InvestorDealMap</title>
+<meta name="description" content="Zoning, proposed rezonings, flood zones and the deals that pass your rules, all on one map.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#047857">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Gary Kerber | InvestorDealMap">
+<meta property="og:description" content="Zoning, proposed rezonings, flood zones and the deals that pass your rules, all on one map.">
+<meta property="og:url" content="https://surgency.cloud/cards/dealmap/">
+<meta property="og:image" content="https://surgency.cloud/cards/dealmap/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--page);color:var(--ink);font:400 16px/1.5 var(--body);
+ -webkit-font-smoothing:antialiased;display:flex;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;display:flex;flex-direction:column;width:100%;max-width:430px;background:var(--surface,#fff);border-radius:22px;overflow:hidden;
+ box-shadow:0 30px 70px -24px rgba(0,0,0,.45)}
+.cover{position:relative;overflow:hidden}
+.cover .motif{position:absolute;inset:0;width:100%;height:100%}
+.who{padding:24px 24px 4px}
+.name{margin:0;font-family:var(--display);font-size:34px;line-height:1.05}
+.role{margin:8px 0 0;font-weight:600;font-size:16px}
+.pitch{margin:10px 0 0;color:var(--muted);font-size:15px;line-height:1.5;max-width:34em}
+.actions{padding:20px 24px 6px;display:grid;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 14px;border-radius:var(--r);
+ font:600 15px/1 var(--body);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.save{background:var(--accent);color:var(--accent-ink);min-height:54px;font-size:16px;border:0}
+.trio{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}
+.trio .btn{background:var(--soft);color:var(--ink)}
+.btn .ic{width:20px;height:20px;flex:none}
+.ledger{list-style:none;margin:14px 0 22px;padding:0 24px}
+.ledger li+li{border-top:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:14px;padding:13px 0;color:inherit;text-decoration:none}
+.row .ic{width:20px;height:20px;flex:none;color:var(--muted)}
+.row .kv{display:flex;flex-direction:column;min-width:0}
+.row .k{font-size:12.5px;line-height:1.3;color:var(--muted)}
+.row .v{font-size:16px;font-weight:500;line-height:1.35;overflow-wrap:anywhere}
+.foot{padding:16px 24px 26px;margin-top:auto;border-top:1px solid var(--line)}
+.foot .tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.foot .tools .btn{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.fine{margin:16px 0 0;color:var(--muted);font-size:12.5px;line-height:1.45}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;background:#111827;color:#fff;
+ padding:10px 16px;border-radius:999px;font-size:14px;transition:.2s ease;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+dialog{border:0;border-radius:20px;padding:26px 24px 20px;width:min(340px,calc(100vw - 32px));text-align:center;color:#111}
+dialog::backdrop{background:rgba(10,14,22,.6)}
+dialog .qr{width:236px;height:236px;display:block;margin:0 auto}
+dialog p{margin:14px 0 16px;font-size:14px;color:#555}
+dialog button{min-height:44px;width:100%;border-radius:12px;border:1px solid #ddd;background:#fff;font:600 15px/1 system-ui,sans-serif;cursor:pointer}
+@media (max-width:480px){body{padding:0}.card{max-width:none;border-radius:0;box-shadow:none;min-height:100vh;min-height:100dvh}}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+
+.b-dealmap{--page:#06402F;--ink:#16202B;--muted:#5B6876;--line:#E3E8EC;--accent:#047857;--accent-ink:#fff;--soft:#E6F4EE;
+ --r:10px;--display:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--body:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.b-dealmap .name{font-weight:700;letter-spacing:-.02em}
+.b-dealmap .cover{height:236px;background:linear-gradient(145deg,#12B07D 0%,#0A8F63 48%,#047857 100%)}
+.b-dealmap .lockup{position:absolute;z-index:1;left:24px;bottom:26px;display:flex;align-items:center;gap:14px;margin:0}
+.b-dealmap .lockup .logo{width:64px;height:64px;border-radius:15px;box-shadow:0 10px 24px -10px rgba(0,40,25,.7),0 0 0 1px rgba(255,255,255,.22)}
+.b-dealmap .lockup .wm{font:650 29px/1.1 var(--display);letter-spacing:-.012em;color:#fff}
+</style>
+</head>
+<body class="b-dealmap">
+<main class="card">
+<header class="cover"><svg class="motif" viewBox="0 0 440 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#fff" stroke-opacity=".13" stroke-width="2"><line x1="-60" y1="-30" x2="10" y2="270"/><line x1="18" y1="-30" x2="88" y2="270"/><line x1="96" y1="-30" x2="166" y2="270"/><line x1="174" y1="-30" x2="244" y2="270"/><line x1="252" y1="-30" x2="322" y2="270"/><line x1="330" y1="-30" x2="400" y2="270"/><line x1="408" y1="-30" x2="478" y2="270"/><line x1="486" y1="-30" x2="556" y2="270"/><line x1="-20" y1="20" x2="460" y2="-32"/><line x1="-20" y1="82" x2="460" y2="30"/><line x1="-20" y1="144" x2="460" y2="92"/><line x1="-20" y1="206" x2="460" y2="154"/><line x1="-20" y1="268" x2="460" y2="216"/><line x1="-20" y1="330" x2="460" y2="278"/></g></svg><p class="lockup"><img class="logo" src="idm-icon.png" alt="" width="180" height="180"><span class="wm">InvestorDealMap</span></p></header>
+<section class="who">
+<h1 class="name">Gary Kerber</h1>
+
+<p class="pitch">Zoning, proposed rezonings, flood zones and the deals that pass your rules, all on one map.</p>
+</section>
+<div class="actions">
+<a class="btn save" href="Gary-Kerber-InvestorDealMap.vcf"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8.5" r="3.6"/><path d="M3.5 19.5a6 6 0 0 1 12 0M18.5 8v6M15.5 11h6"/></svg>Save contact</a>
+<div class="trio"><a class="btn" href="tel:+17184900678"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a10.8 10.8 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a1.9 1.9 0 0 1-2 1.9A16.3 16.3 0 0 1 4.6 5.5a1.9 1.9 0 0 1 2-2z"/></svg>Call</a><a class="btn" href="sms:+17184900678"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5h15v10.5H9.2L5.6 19.2v-3.2H4.5z"/></svg>Text</a></div>
+</div>
+<ul class="ledger">
+<li><a class="row" href="tel:+17184900678"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a10.8 10.8 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a1.9 1.9 0 0 1-2 1.9A16.3 16.3 0 0 1 4.6 5.5a1.9 1.9 0 0 1 2-2z"/></svg><span class="kv"><span class="k">Cell</span><span class="v">(718) 490-0678</span></span></a></li>
+<li><a class="row" href="https://investordealmap.com" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5S9.6 5.9 12 3.5z"/></svg><span class="kv"><span class="k">Website</span><span class="v">investordealmap.com</span></span></a></li>
+</ul>
+<footer class="foot">
+<div class="tools"><button class="btn" id="share" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7.8 7.7 12 3.5l4.2 4.2M5.5 12.5v6a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share card</button><button class="btn" id="showqr" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx=".6"/><rect x="14" y="4" width="6" height="6" rx=".6"/><rect x="4" y="14" width="6" height="6" rx=".6"/><path d="M14 14h2.5v2.5H14zM17.5 17.5H20V20h-2.5zM14 18.5v1.5M20 14v1.5"/></svg>QR code</button></div>
+
+</footer>
+</main>
+<dialog id="qrdlg" aria-label="QR code"><svg class="qr" role="img" aria-label="QR code for this card" viewBox="0 0 33 33" class="segno"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#047857" d="M2 2.5h7m1 0h1m3 0h2m3 0h3m2 0h7m-29 1h1m5 0h1m1 0h1m1 0h2m1 0h1m4 0h1m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m5 0h3m4 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m5 0h1m1 0h4m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h2m2 0h1m3 0h1m1 0h2m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h3m1 0h1m1 0h1m2 0h2m-19 1h1m1 0h2m1 0h3m4 0h2m2 0h5m1 0h1m2 0h1m1 0h2m-29 1h3m1 0h2m2 0h1m2 0h1m1 0h1m2 0h1m1 0h7m3 0h1m-27 1h3m1 0h3m3 0h2m2 0h2m3 0h1m2 0h1m1 0h2m-25 1h1m1 0h1m2 0h3m7 0h1m1 0h4m4 0h1m-29 1h2m4 0h1m1 0h1m1 0h1m3 0h1m2 0h1m1 0h1m5 0h2m-27 1h2m1 0h1m5 0h1m1 0h2m1 0h6m2 0h1m3 0h3m-29 1h1m2 0h7m1 0h3m2 0h2m1 0h1m1 0h1m2 0h1m1 0h3m-29 1h1m2 0h1m3 0h4m1 0h1m1 0h3m1 0h1m1 0h3m1 0h1m2 0h1m-27 1h2m2 0h2m3 0h2m2 0h2m2 0h4m2 0h2m1 0h1m-24 1h1m2 0h1m1 0h1m1 0h2m1 0h2m4 0h1m2 0h1m1 0h3m-28 1h1m2 0h2m1 0h2m1 0h3m1 0h4m3 0h2m1 0h2m1 0h1m-22 1h1m1 0h2m1 0h5m2 0h1m1 0h4m3 0h1m-26 1h6m4 0h1m1 0h2m1 0h11m-19 1h1m3 0h1m3 0h1m3 0h1m3 0h5m-29 1h7m1 0h1m5 0h1m1 0h1m2 0h2m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h4m1 0h2m3 0h1m1 0h1m3 0h2m1 0h2m-29 1h1m1 0h3m1 0h1m8 0h1m1 0h2m1 0h5m1 0h1m-27 1h1m1 0h3m1 0h1m1 0h4m3 0h2m4 0h1m2 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h3m5 0h3m1 0h2m1 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m2 0h2m1 0h1m2 0h2m3 0h4m1 0h1m1 0h1m-28 1h7m1 0h3m3 0h1m3 0h1m1 0h2m1 0h1m1 0h1m1 0h1"/></svg><p>Scan to open this card</p><button type="button">Close</button></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var t=document.querySelector('.toast');
+  function toast(m){t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},2200)}
+  var url=location.href.split('#')[0];
+  document.getElementById('share').addEventListener('click',function(){
+    var d={title:document.title,url:url};
+    if(navigator.share){navigator.share(d).catch(function(){});return}
+    if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){toast('Link copied')},function(){toast(url)})}else{toast(url)}
+  });
+  var dlg=document.getElementById('qrdlg');
+  document.getElementById('showqr').addEventListener('click',function(){if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}});
+  dlg.querySelector('button').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
+  dlg.addEventListener('click',function(e){if(e.target===dlg){dlg.close()}});
+})();
+</script>
+</body>
+</html>

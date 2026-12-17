@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gary Kerber | RECon Group</title>
+<meta name="description" content="South Florida Real Estate &amp; Construction Network. Events, news, networking and a members hub.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F4EAD7">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Gary Kerber | RECon Group">
+<meta property="og:description" content="South Florida Real Estate &amp; Construction Network. Events, news, networking and a members hub.">
+<meta property="og:url" content="https://surgency.cloud/cards/recon/">
+<meta property="og:image" content="https://surgency.cloud/cards/recon/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--page);color:var(--ink);font:400 16px/1.5 var(--body);
+ -webkit-font-smoothing:antialiased;display:flex;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;display:flex;flex-direction:column;width:100%;max-width:430px;background:var(--surface,#fff);border-radius:22px;overflow:hidden;
+ box-shadow:0 30px 70px -24px rgba(0,0,0,.45)}
+.cover{position:relative;overflow:hidden}
+.cover .motif{position:absolute;inset:0;width:100%;height:100%}
+.who{padding:24px 24px 4px}
+.name{margin:0;font-family:var(--display);font-size:34px;line-height:1.05}
+.role{margin:8px 0 0;font-weight:600;font-size:16px}
+.pitch{margin:10px 0 0;color:var(--muted);font-size:15px;line-height:1.5;max-width:34em}
+.actions{padding:20px 24px 6px;display:grid;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 14px;border-radius:var(--r);
+ font:600 15px/1 var(--body);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.save{background:var(--accent);color:var(--accent-ink);min-height:54px;font-size:16px;border:0}
+.trio{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}
+.trio .btn{background:var(--soft);color:var(--ink)}
+.btn .ic{width:20px;height:20px;flex:none}
+.ledger{list-style:none;margin:14px 0 22px;padding:0 24px}
+.ledger li+li{border-top:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:14px;padding:13px 0;color:inherit;text-decoration:none}
+.row .ic{width:20px;height:20px;flex:none;color:var(--muted)}
+.row .kv{display:flex;flex-direction:column;min-width:0}
+.row .k{font-size:12.5px;line-height:1.3;color:var(--muted)}
+.row .v{font-size:16px;font-weight:500;line-height:1.35;overflow-wrap:anywhere}
+.foot{padding:16px 24px 26px;margin-top:auto;border-top:1px solid var(--line)}
+.foot .tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.foot .tools .btn{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.fine{margin:16px 0 0;color:var(--muted);font-size:12.5px;line-height:1.45}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;background:#111827;color:#fff;
+ padding:10px 16px;border-radius:999px;font-size:14px;transition:.2s ease;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+dialog{border:0;border-radius:20px;padding:26px 24px 20px;width:min(340px,calc(100vw - 32px));text-align:center;color:#111}
+dialog::backdrop{background:rgba(10,14,22,.6)}
+dialog .qr{width:236px;height:236px;display:block;margin:0 auto}
+dialog p{margin:14px 0 16px;font-size:14px;color:#555}
+dialog button{min-height:44px;width:100%;border-radius:12px;border:1px solid #ddd;background:#fff;font:600 15px/1 system-ui,sans-serif;cursor:pointer}
+@media (max-width:480px){body{padding:0}.card{max-width:none;border-radius:0;box-shadow:none;min-height:100vh;min-height:100dvh}}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+
+.b-recon{--page:linear-gradient(160deg,#F6EAD2 0%,#FBF8F1 46%,#DCEBF7 100%);--ink:#2B2A2D;--muted:#5E5A54;
+ --line:rgba(70,55,30,.14);--accent:#8A5F22;--accent-ink:#fff;--soft:rgba(168,116,42,.10);--r:999px;
+ --display:'Montserrat',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;--surface:rgba(255,255,255,.74)}
+.b-recon .card{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.b-recon .name{font-weight:800;letter-spacing:-.02em}
+.b-recon .cover{height:250px;background:linear-gradient(120deg,#F3E2C2 0%,#FDFBF6 52%,#D6E8F6 100%);display:grid;place-items:center}
+.b-recon .cover .logo{width:236px;height:auto;filter:drop-shadow(0 10px 18px rgba(80,60,20,.16))}
+.b-recon .save{background:linear-gradient(180deg,#A8742A,#8A5F22)}
+.b-recon .row .k{color:#7A6440}
+</style>
+</head>
+<body class="b-recon">
+<main class="card">
+<header class="cover"><img class="logo" src="recon-logo.png" alt="RECon Group" width="570" height="400"></header>
+<section class="who">
+<h1 class="name">Gary Kerber</h1>
+
+<p class="pitch">South Florida Real Estate &amp; Construction Network. Events, news, networking and a members hub.</p>
+</section>
+<div class="actions">
+<a class="btn save" href="Gary-Kerber-RECon-Group.vcf"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8.5" r="3.6"/><path d="M3.5 19.5a6 6 0 0 1 12 0M18.5 8v6M15.5 11h6"/></svg>Save contact</a>
+<div class="trio"><a class="btn" href="tel:+17184900678"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a10.8 10.8 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a1.9 1.9 0 0 1-2 1.9A16.3 16.3 0 0 1 4.6 5.5a1.9 1.9 0 0 1 2-2z"/></svg>Call</a><a class="btn" href="sms:+17184900678"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5h15v10.5H9.2L5.6 19.2v-3.2H4.5z"/></svg>Text</a></div>
+</div>
+<ul class="ledger">
+<li><a class="row" href="tel:+17184900678"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a10.8 10.8 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a1.9 1.9 0 0 1-2 1.9A16.3 16.3 0 0 1 4.6 5.5a1.9 1.9 0 0 1 2-2z"/></svg><span class="kv"><span class="k">Cell</span><span class="v">(718) 490-0678</span></span></a></li>
+<li><a class="row" href="https://recon.surgency.cloud" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5S9.6 5.9 12 3.5z"/></svg><span class="kv"><span class="k">Members hub</span><span class="v">recon.surgency.cloud</span></span></a></li>
+<li><a class="row" href="https://www.google.com/maps/search/?api=1&amp;query=Mandel+Public+Library%2C+411+Clematis+St%2C+West+Palm+Beach%2C+FL" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="9.5" r="2.3"/></svg><span class="kv"><span class="k">Education Series</span><span class="v">Mandel Public Library, 411 Clematis St, West Palm Beach, FL</span></span></a></li>
+</ul>
+<footer class="foot">
+<div class="tools"><button class="btn" id="share" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7.8 7.7 12 3.5l4.2 4.2M5.5 12.5v6a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share card</button><button class="btn" id="showqr" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx=".6"/><rect x="14" y="4" width="6" height="6" rx=".6"/><rect x="4" y="14" width="6" height="6" rx=".6"/><path d="M14 14h2.5v2.5H14zM17.5 17.5H20V20h-2.5zM14 18.5v1.5M20 14v1.5"/></svg>QR code</button></div>
+
+</footer>
+</main>
+<dialog id="qrdlg" aria-label="QR code"><svg class="qr" role="img" aria-label="QR code for this card" viewBox="0 0 33 33" class="segno"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#2b2a2d" d="M2 2.5h7m1 0h2m2 0h2m1 0h1m1 0h3m2 0h7m-29 1h1m5 0h1m1 0h2m2 0h2m4 0h1m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m4 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m2 0h2m1 0h1m4 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h3m2 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h3m1 0h1m3 0h1m1 0h2m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m1 0h2m3 0h4m-19 1h1m1 0h2m1 0h3m3 0h3m1 0h6m1 0h1m2 0h1m1 0h2m-29 1h2m1 0h1m5 0h1m3 0h2m3 0h7m3 0h1m-28 1h1m1 0h4m1 0h1m2 0h3m3 0h1m3 0h1m2 0h1m1 0h2m-27 1h1m1 0h1m5 0h1m1 0h1m3 0h1m2 0h1m1 0h4m4 0h1m-29 1h2m2 0h3m1 0h2m4 0h1m2 0h1m1 0h1m5 0h2m-26 1h3m3 0h1m2 0h2m2 0h6m2 0h1m3 0h3m-28 1h1m1 0h1m2 0h3m1 0h4m3 0h1m1 0h1m1 0h1m2 0h1m1 0h3m-29 1h3m6 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m2 0h1m-28 1h2m2 0h4m1 0h4m1 0h2m2 0h4m2 0h2m1 0h1m-26 1h2m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m4 0h1m2 0h1m1 0h3m-28 1h1m1 0h1m3 0h1m1 0h1m1 0h7m3 0h2m1 0h2m1 0h1m-25 1h1m4 0h1m1 0h2m2 0h3m1 0h1m1 0h4m3 0h1m-26 1h1m1 0h4m2 0h1m3 0h2m1 0h11m-19 1h2m2 0h1m3 0h1m3 0h1m3 0h5m-29 1h7m1 0h5m1 0h1m1 0h1m2 0h2m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h3m2 0h2m3 0h1m1 0h1m3 0h2m1 0h1m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h1m2 0h1m1 0h2m1 0h5m1 0h2m-28 1h1m1 0h3m1 0h1m1 0h3m2 0h1m1 0h2m4 0h1m2 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m5 0h1m1 0h3m1 0h2m1 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m3 0h1m2 0h2m5 0h4m1 0h1m1 0h1m-28 1h7m1 0h2m2 0h2m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1"/></svg><p>Scan to open this card</p><button type="button">Close</button></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var t=document.querySelector('.toast');
+  function toast(m){t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},2200)}
+  var url=location.href.split('#')[0];
+  document.getElementById('share').addEventListener('click',function(){
+    var d={title:document.title,url:url};
+    if(navigator.share){navigator.share(d).catch(function(){});return}
+    if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){toast('Link copied')},function(){toast(url)})}else{toast(url)}
+  });
+  var dlg=document.getElementById('qrdlg');
+  document.getElementById('showqr').addEventListener('click',function(){if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}});
+  dlg.querySelector('button').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
+  dlg.addEventListener('click',function(e){if(e.target===dlg){dlg.close()}});
+})();
+</script>
+</body>
+</html>

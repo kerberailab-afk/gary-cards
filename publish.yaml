@@ -1,0 +1,19 @@
+# One-shot job for Hostinger Docker Manager on Gary's VPS.
+# Copies site/ from this repo into /srv/www/cards, served at https://surgency.cloud/cards/.
+# It mounts only /srv/www/cards and touches nothing else on the server.
+services:
+  publish:
+    image: alpine:3.20
+    container_name: cards-publish
+    restart: "no"
+    volumes:
+      - /srv/www/cards:/cards
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -e
+        apk add --no-cache git rsync >/dev/null
+        rm -rf /tmp/src
+        git clone --depth 1 https://github.com/kerberailab-afk/gary-cards.git /tmp/src
+        rsync -a --delete --exclude .git /tmp/src/site/ /cards/
+        echo "PUBLISHED $$(git -C /tmp/src rev-parse --short HEAD) $$(find /cards -type f | wc -l) files"

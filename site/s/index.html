@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gary Kerber's cards</title>
+<meta name="description" content="Gary Kerber's business cards. Save his contact or open each card.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F2F4F7">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Gary Kerber's cards">
+<meta property="og:description" content="Save my contact or open each card.">
+<meta property="og:image" content="https://surgency.cloud/cards/s/og.jpg">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<style>
+:root{--bg:#F2F4F7;--card:#fff;--ink:#0E1116;--muted:#5F6B7A;--line:#E3E7ED;--pick:#2563EB;--pick-soft:#E8EFFE;
+ --font:system-ui,-apple-system,'SF Pro Text','Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 var(--font);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pick);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 18px;border-radius:14px;
+ border:0;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn-main{background:var(--ink);color:#fff}
+.btn-soft{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.btn[disabled]{opacity:.38;cursor:default}
+.btn svg{width:20px;height:20px;flex:none}
+.toast{position:fixed;left:50%;bottom:calc(110px + env(safe-area-inset-bottom));transform:translate(-50%,16px);opacity:0;
+ background:#111827;color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;transition:.2s ease;pointer-events:none;z-index:60}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.toast,.tile,.sheet{transition:none!important}}
+
+.wrap{max-width:560px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom))}
+.me{background:#fff;border-radius:22px;padding:24px 20px 20px;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px var(--line)}
+.me h1{margin:0;font-size:32px;line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.me .sub{margin:6px 0 0;color:var(--muted);font-size:15px}
+.me .acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.me .acts .btn-main{grid-column:1/-1}
+.lead{margin:22px 4px 10px;color:var(--muted);font-size:15px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.biz a{display:block;background:#fff;border-radius:18px;overflow:hidden;color:inherit;text-decoration:none;
+ box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px var(--line)}
+.biz img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;background:#dde3ea}
+.biz .tx{padding:14px 16px 16px}
+.biz b{display:block;font-size:17px;line-height:1.3}
+.biz span{display:block;margin-top:4px;color:var(--muted);font-size:14.5px;line-height:1.45}
+.biz em{display:block;margin-top:8px;font-style:normal;color:var(--pick);font-weight:600;font-size:15px}
+.again{margin-top:18px;width:100%}
+.empty{background:#fff;border-radius:18px;padding:22px 20px;box-shadow:0 0 0 1px var(--line)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="me">
+<h1>Gary Kerber</h1>
+<p class="sub">Cell (718) 490-0678</p>
+<div class="acts">
+<a class="btn btn-main" id="save" href="#"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8.5" r="3.6"/><path d="M3.5 19.5a6 6 0 0 1 12 0M18.5 8v6M15.5 11h6"/></svg>Save contact</a>
+<a class="btn btn-soft" href="tel:+17184900678"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a10.8 10.8 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a1.9 1.9 0 0 1-2 1.9A16.3 16.3 0 0 1 4.6 5.5a1.9 1.9 0 0 1 2-2z"/></svg>Call</a>
+<a class="btn btn-soft" href="sms:+17184900678"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5h15v10.5H9.2L5.6 19.2v-3.2H4.5z"/></svg>Text</a>
+</div>
+</section>
+<p class="lead" id="lead"></p>
+<ul class="list" id="list"></ul>
+<button class="btn btn-soft again" id="again" type="button"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7.8 7.7 12 3.5l4.2 4.2M5.5 12.5v6a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share these cards</button>
+</main>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var CARDS = [{"c": "sp", "s": "spire", "n": "Spire Constructors", "p": "Commercial buildings, tenant fit-outs, custom homes and ADUs across Florida."}, {"c": "mr", "s": "mrgc", "n": "MRGC Group", "p": "Building trust through quality work. Commercial new construction, renovation and restoration."}, {"c": "sr", "s": "sheetrisk", "n": "SheetRisk", "p": "Catch the conflicts before the GC does. The leading AI construction drawing reader for the people whose profits depend on it."}, {"c": "gl", "s": "gclevel", "n": "GC Level", "p": "The one leveling sheet for every bid on the job, no matter how it arrived, with the scope drafted from the drawings before the job goes out."}, {"c": "su", "s": "surgency", "n": "Surgency", "p": "AI-powered websites, CRM, AI phone assistants and marketing automation for growing businesses."}, {"c": "rc", "s": "recon", "n": "RECon Group", "p": "South Florida Real Estate & Construction Network. Events, news, networking and a members hub."}, {"c": "dm", "s": "dealmap", "n": "InvestorDealMap", "p": "Zoning, proposed rezonings, flood zones and the deals that pass your rules, all on one map."}, {"c": "u5", "s": "unit561", "n": "Unit 561", "p": "We buy Florida property for cash. Top dollar for the houses nobody else wants, bought as-is with no fees or commissions."}], CELL = "+17184900678";
+  var raw = (new URLSearchParams(location.search).get('c') || '').toLowerCase().split(/[.,\s-]+/);
+  var sel = CARDS.filter(function(x){ return raw.indexOf(x.c) > -1 || raw.indexOf(x.s) > -1; });
+  if (sel.length === 1) { location.replace('../' + sel[0].s + '/'); return; }
+  var list = document.getElementById('list'), lead = document.getElementById('lead'), save = document.getElementById('save');
+  if (!sel.length) {
+    lead.textContent = 'This link doesn\u2019t point to any of my cards. You can still save my number or call me.';
+    save.href = 'v/' + CARDS.map(function(x){ return x.c; }).join('-') + '.vcf';
+    return;
+  }
+  save.href = 'v/' + sel.map(function(x){ return x.c; }).join('-') + '.vcf';
+  lead.textContent = 'Save contact adds one contact with all ' + sel.length + ' businesses. Tap a card to see its details.';
+  list.innerHTML = sel.map(function(x){
+    return '<li class="biz"><a href="../' + x.s + '/"><img src="../' + x.s + '/thumb.jpg" alt="" width="600" height="315">' +
+      '<div class="tx"><b></b><span></span><em>Open card</em></div></a></li>';
+  }).join('');
+  [].forEach.call(list.querySelectorAll('.biz'), function(li, i){ li.querySelector('b').textContent = sel[i].n; li.querySelector('span').textContent = sel[i].p; });
+  document.title = 'Gary Kerber | ' + sel.map(function(x){ return x.n; }).join(', ');
+  var t = document.querySelector('.toast');
+  document.getElementById('again').addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    if (navigator.share) { navigator.share({ title: document.title, url: url }).catch(function(){}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(function(){ t.textContent = 'Link copied'; t.classList.add('on'); setTimeout(function(){ t.classList.remove('on'); }, 2200); });
+  });
+})();
+</script>
+</body>
+</html>
